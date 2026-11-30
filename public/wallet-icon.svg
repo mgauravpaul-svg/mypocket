@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10b981" />
+      <stop offset="100%" stop-color="#059669" />
+    </linearGradient>
+    <linearGradient id="gradCard" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3b82f6" />
+      <stop offset="100%" stop-color="#1d4ed8" />
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="12" stdDeviation="16" flood-color="#059669" flood-opacity="0.3"/>
+    </filter>
+  </defs>
+  <!-- Background Card -->
+  <rect x="76" y="96" width="360" height="230" rx="36" fill="url(#gradCard)" opacity="0.8" />
+  <!-- Foreground Wallet Main Body -->
+  <rect x="56" y="156" width="400" height="260" rx="42" fill="url(#grad1)" filter="url(#shadow)"/>
+  <!-- Wallet Stitch Line -->
+  <rect x="76" y="176" width="360" height="220" rx="30" fill="none" stroke="#ffffff" stroke-width="4" stroke-dasharray="10 10" stroke-opacity="0.3" />
+  <!-- Wallet Flap -->
+  <path d="M300 240 H456 V332 H300 C274.6 332 254 311.4 254 286 C254 260.6 274.6 240 300 240 Z" fill="#047857"/>
+  <!-- Wallet Clasp Circle -->
+  <circle cx="310" cy="286" r="16" fill="#fbbf24" stroke="#d97706" stroke-width="4" />
+  <!-- Rupee Symbol on Card -->
+  <text x="210" y="306" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-weight="bold" font-size="64" fill="#ffffff" text-anchor="middle">₹</text>
+</svg>
